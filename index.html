@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portfolio</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"/>
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    
+    <header>
+        <div class="encabezado">
+            <button class="menu-toggle" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <h1 class="nombre" >Adolfo Alejandro Rojas</h1>
+        
+            
+        </div>
+
+        <nav class="navbar">
+        
+            <ul class="menu" id="menu">
+                
+                <li>
+                    <a href="#sobre-mi">SOBRE MÍ</a>
+                </li>
+                <li>
+                    <a href="#tecnologi">TECNOLOGÍAS</a>
+                </li>
+                <li>
+                    <a href="#proyectos"> PROYECTOS</a>
+                </li>
+                <li>
+                    <a href="#contacto">CONTACTO</a>
+                </li>
+                <li>
+                     <button id="theme-toggle">
+                        <i class="fa-solid fa-moon"></i>
+                     </button>
+                </li>
+            </ul>
+            
+        </nav>
+    </header>
+    <section class="hero" id="sobre-mi">
+         
+        <div class="hero-imagen">
+                <img  src="imagen/me.jpg" alt="foto">
+        </div>
+
+        <div class="hero-texto">
+            <h2>Hola, soy Adolfo</h2>
+            <p>Soy de El Galpón, Salta. Estoy en el último año de la Tecnicatura en Análisis de Sistemas y Desarrollo de Software, y lo que más disfruto es convertir una idea o un problema de todos los días en un programa que de verdad sirva. Me gusta escuchar primero, entender qué necesita la otra persona y recién ahí ponerme a programar.</p>
+            <a class="boton-proyectos" href="#proyectos">Ver proyectos</a>
+        </div>
+    </section>
+        
+
+<!--Seccion tecnologias-->
+
+<section class="tecnologia" id="tecnologi">
+    <h2 >Tecnologías</h2>
+    <div class="grid-tecnologia">
+         <div class="card-tecnologias">
+            <h3>Inteligencias Artificiales</h3>
+            <div class="tec-iconos">
+                <div class="tecnologias">
+                     <i class="devicon-claude-plain colored"></i>
+                    <span>Claude for Windows</span>
+
+                </div>
+                
+                <div class="tecnologias">
+                     <svg class="icono-gemini" viewBox="0 0 24 24" xmlns="http://w3.org">
+                        <defs>
+                            <linearGradient id="gemini-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#4285F4"/>
+                                <stop offset="50%" stop-color="#9B72CB"/>
+                                <stop offset="100%" stop-color="#D96570"/>
+                            </linearGradient>
+                        </defs>
+                        <path fill="url(#gemini-grad)" d="M12 1C12 7.075 16.925 12 23 12C16.925 12 12 16.925 12 23C12 16.925 7.075 12 1 12C7.075 12 12 7.075 12 1Z"/>
+                    </svg>
+                    <span>Gemini</span>
+
+                </div>
+
+
+            </div>
+            
+        </div>
+
+        <div class="card-tecnologias">
+            <h3>Lenguajes</h3>
+            <div class="tec-iconos">
+                <div class="tecnologias">
+                    <i class="devicon-c-plain colored"></i>
+                    <span>C</span>
+                </div>
+
+                <div class="tecnologias">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="tecnologias">
+                    <i class="devicon-php-plain colored"></i>
+                    <span>PHP</span>
+
+                </div>
+
+                <div class="tecnologias">
+                    <i class="devicon-python-plain colored"></i>
+                    <span>Python</span>
+
+                </div>
+
+
+            </div>
+        
+        </div>
+
+    
+    
+    
+        <div class="card-tecnologias">
+        <h3>Bases de Datos</h3>
+        <div class="tec-iconos">
+            <div class="tecnologias">
+                  <i class="devicon-mysql-plain colored"></i>
+                  <span>MySQL</span>
+            </div>
+            <div class="tecnologias">
+                  <i class="devicon-sqlite-plain colored"></i>
+                  <span>SQLite3</span>
+        </div>
+                
+            </div>
+
+        </div>
+   
+        
+        <div class="card-tecnologias">
+            <h3>Desarrollo Web</h3>
+            <div class="tec-iconos">
+                <div class="tecnologias">
+                    <i class="devicon-html5-plain colored"></i>
+                    <span>HTML5</span>
+
+                </div>
+                <div class="tecnologias">
+                    <i class="devicon-css3-plain colored"></i>
+                    <span>CSS3</span>
+
+                </div>
+
+
+            </div>
+            
+        </div>
+
+         <div class="card-tecnologias">
+            <h3>Frameworks</h3>
+            <div class="tec-iconos">
+                <div class="tecnologias">
+                     <i class="icono-flet" title="Flet"></i>
+                    <span>Flet</span>
+
+                </div>
+                
+
+
+            </div>
+            
+        </div>
+        
+    </div>
+
+    
+
+    
+
+
+</section>
+<section class="proyectos">
+
+        <h2 id="proyectos">Proyectos</h2>
+
+        <!-- Proyecto 1 -->
+
+        <article class="proyecto">
+
+            <div class="proyecto-header">
+
+                <h3>Pintan esos Mates</h3>
+
+            </div>
+
+            <div class="proyecto-contenido">
+
+                <!-- Información -->
+
+                <div class="proyecto-info">
+
+                    <div class="proyecto-tecnologias">
+
+                        <i class="devicon-html5-plain colored"></i>
+
+                        <i class="devicon-css3-plain colored"></i>
+
+                        <i class="devicon-php-plain colored"></i>
+
+                        <i class="devicon-mysql-plain colored"></i>
+
+                        <span class="etiqueta">XAMPP</span>
+
+                    </div>
+
+                    <p>Sistema web para gestionar, exhibir y vender mates personalizados. Desarrollado con HTML, CSS, PHP y MySQL, usando XAMPP como servidor local.</p>
+
+                </div>
+
+                <!-- Captura principal -->
+
+                <div class="proyecto-demo">
+
+                    <img
+                        src="imagen/Captura de pantalla 2026-08-13 222132.png"
+                        alt="Captura principal">
+
+                </div>
+
+            </div>
+
+            <!-- Galería -->
+
+            <div class="proyecto-galeria">
+
+                <img
+                    class="captura"
+                    src="imagen/Captura de pantalla 2026-08-13 222304.png"
+                    alt="Captura 1">
+
+                <img
+                    class="captura"
+                    src="imagen/Captura de pantalla 2026-08-13 222242.png"
+                    alt="Captura 2">
+
+                <img
+                    class="captura"
+                    src="imagen/Captura de pantalla 2026-08-13 222150.png"
+                    alt="Captura 3">
+
+            </div>
+
+        </article>
+
+        <!-- Proyecto 2 -->
+
+        <article class="proyecto">
+
+            <div class="proyecto-header">
+
+                <h3>Agenda Personal</h3>
+
+                
+
+            </div>
+
+            <div class="proyecto-contenido">
+
+                <div class="proyecto-info">
+
+                    <div class="proyecto-tecnologias">
+                        <i class="devicon-python-plain colored" title="Python"></i>
+                        <i class="icono-flet" title="Flet"></i>
+                        <i class="devicon-sqlite-plain colored" title="SQLite3"></i>
+                        <i class="devicon-claude-plain colored" title="Claude"></i>
+    
+                        
+
+                    </div>
+
+                    <p>Agenda con dos módulos. El público organiza tareas y eventos, envía recordatorios y muestra el tiempo dedicado a cada actividad en la computadora. El privado permite registrar estados de ánimo con imágenes y canciones. Hecha con Python, Flet y SQLite3, con Claude como apoyo para datos de prueba, revisión y optimización.</p>
+
+                </div>
+
+                <div class="proyecto-demo">
+
+                    <img
+                        src="imagen/principalAgenda.png"
+                        alt="Captura principal">
+
+                </div>
+
+            </div>
+
+            <div class="proyecto-galeria">
+
+                <img
+                    class="captura"
+                    src="imagen/agenda1.png"
+                    alt="Captura 1">
+
+                <img
+                    class="captura"
+                    src="imagen/agenda2.png"
+                    alt="Captura 2">
+
+                <img
+                    class="captura"
+                    src="imagen/agenda3.png"
+                    alt="Captura 3">
+
+            </div>
+
+        </article>
+
+        <!-- Proyecto 3 -->
+
+        <article class="proyecto">
+
+            <div class="proyecto-header">
+
+                <h3>Sistema de Gestión Docente</h3>
+
+            </div>
+
+            <div class="proyecto-contenido">
+
+                <div class="proyecto-info">
+
+                    <div class="proyecto-tecnologias">
+
+                        
+        <i class="devicon-python-plain colored" title="Python"></i>
+        <i class="icono-flet" title="Flet"></i>
+        <i class="devicon-sqlite-plain colored" title="SQLite3"></i>
+        <i class="devicon-claude-plain colored" title="Claude"></i>
+    
+
+                        
+
+                    </div>
+
+                    <p>Sistema para que el personal administrativo del Instituto de Carreras Superiores Nº 6034, Anexo 6021, gestione datos de docentes, asignaturas, horarios y evaluaciones, e imprima certificados y constancias.</p>
+
+                </div>
+
+                <div class="proyecto-demo">
+
+                    <img
+                        src="imagen/Captura de pantalla 2026-12-07 021927.png"
+                        alt="Captura principal">
+
+                </div>
+
+            </div>
+
+            <div class="proyecto-galeria">
+
+                <img
+                    class="captura"
+                    src="imagen/Captura de pantalla 2026-12-07 021939.png"
+                    alt="Captura 1">
+
+                <img
+                    class="captura"
+                    src="imagen/Captura de pantalla 2026-12-07 022045.png"
+                    alt="Captura 2">
+
+                <img
+                    class="captura"
+                    src="imagen/Captura de pantalla 2026-12-07 021952.png"
+                    alt="Captura 3">
+
+            </div>
+
+        </article>
+
+           <!-- Proyecto 4 -->
+
+        <article class="proyecto">
+
+            <div class="proyecto-header">
+
+                <h3>Sistema para el Control de Reparaciones de Equipos de Frío</h3>
+
+                
+
+            </div>
+
+            <div class="proyecto-contenido">
+
+                <div class="proyecto-info">
+
+                    <div class="proyecto-tecnologias">
+                        <i class="devicon-python-plain colored" title="Python"></i>
+                        <i class="icono-flet" title="Flet"></i>
+                        <i class="devicon-sqlite-plain colored" title="SQLite3"></i>
+                        <i class="devicon-claude-plain colored" title="Claude"></i>
+    
+                        
+
+                    </div>
+
+                    <p>Aplicación de escritorio desarrollada en Python con Flet y SQLite3 para administrar de forma integral
+                         las operaciones de un taller de refrigeración y climatización. Centraliza el panel de métricas,
+                          el seguimiento de reparaciones, el inventario de repuestos (con soporte de lector de código de barras e importación/exportación de planillas), el control de pagos, cuotas y garantías, y la generación de copias de seguridad automáticas, contando con Claude como apoyo durante el desarrollo.</p>
+
+                </div>
+
+                <div class="proyecto-demo">
+
+                    <img
+                        src="imagen/inicio_Tallerfrio.png"
+                        alt="Captura principal">
+
+                </div>
+
+            </div>
+
+            <div class="proyecto-galeria">
+
+                <img
+                    class="captura"
+                    src="imagen/Tallerfrio1.png"
+                    alt="Captura 1">
+
+                <img
+                    class="captura"
+                    src="imagen/Tallerfrio2.png"
+                    alt="Captura 2">
+
+                <img
+                    class="captura"
+                    src="imagen/Tallerfrio3.png"
+                    alt="Captura 3">
+
+            </div>
+
+    </section>
+
+<section class="contacto">
+    <h2 id="contacto">Contacto</h2>
+    <p class="contacto-intro">¿Tenés un proyecto o una propuesta? Escribime.</p>
+
+    <div class="contacto-grid">
+        <div class="contacto-canales">
+            <a class="canal" href="wap.html" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp" style="background:#25D366"></i>
+                <span><strong>WhatsApp</strong>Escaneá el código QR</span>
+            </a>
+            <a class="canal" href="https://www.instagram.com/adolforojas1105?igsh=b3k1eXN3bmIzNmxt" target="_blank" rel="noopener">
+                <i class="fa-brands fa-instagram" style="background:#E1306C"></i>
+                <span><strong>Instagram</strong>@adolforojas1105</span>
+            </a>
+            <a class="canal" href="https://www.facebook.com/adolfo.rojas.266825" target="_blank" rel="noopener">
+                <i class="fa-brands fa-facebook-f" style="background:#1877F2"></i>
+                <span><strong>Facebook</strong>Adolfo Rojas</span>
+            </a>
+        </div>
+
+        <form id="form-contacto">
+            <input type="hidden" name="access_key" value="4788031b-eecb-40ce-9764-0efadb39131d">
+            <input type="hidden" name="subject" value="Nuevo mensaje desde tu Portfolio">
+            <input type="checkbox" name="botcheck" style="display: none;">
+
+            <div class="campo">
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" required>
+            </div>
+            <div class="campo">
+                <label for="apellido">Apellido</label>
+                <input type="text" name="apellido" id="apellido" required>
+            </div>
+            <div class="campo completo">
+                <label for="mail">Correo</label>
+                <input type="email" name="email" id="mail" required>
+            </div>
+            <div class="campo completo">
+                <label for="mje">Mensaje</label>
+                <textarea id="mje" name="mensaje" rows="5" required></textarea>
+            </div>
+            <button class="enviar completo" type="submit">Enviar mensaje</button>
+            <p id="estado-envio" class="completo" role="status"></p>
+        </form>
+    </div>
+</section> 
+    <dialog id="visor">
+        <img src="" alt="Captura ampliada">
+    </dialog>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
